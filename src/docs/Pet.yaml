@@ -1,0 +1,22 @@
+components:
+  schemas:
+    Pet:
+      type: object
+      properties:
+        _id:
+          type: string
+          description: ID autogenerado por Mongo
+        name:
+          type: string
+          description: Nombre de la mascota
+        species:
+          type: string
+          description: Especie de la mascota
+        adopted:
+          type: boolean
+          description: Indica si la mascota fue adoptada
+      example:
+        _id: 60acc54545c8e82e0475100a
+        name: Bobby
+        species: Dog
+        adopted: false

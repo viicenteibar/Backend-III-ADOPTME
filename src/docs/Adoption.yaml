@@ -1,0 +1,25 @@
+components:
+  schemas:
+    Adoption:
+      type: object
+      properties:
+        _id:
+          type: string
+          description: ID de la adopción
+        user:
+          $ref: '#/components/schemas/User'
+        pet:
+          $ref: '#/components/schemas/Pet'
+    NewAdoption:
+      type: object
+      description: Esquema para crear una nueva adopción
+      properties:
+        user:
+          type: string
+          description: ID del usuario que adopta
+        pet:
+          type: string
+          description: ID de la mascota a adoptar
+      required:
+        - user
+        - pet

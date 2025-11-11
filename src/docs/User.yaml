@@ -1,0 +1,26 @@
+components:
+  schemas:
+    User:
+      type: object
+      properties:
+        _id:
+          type: string
+          description: ID autogenerado por Mongo
+        first_name:
+          type: string
+          description: Nombre del usuario
+        last_name:
+          type: string
+          description: Apellido del usuario
+        email:
+          type: string
+          description: Email del usuario
+        role:
+          type: string
+          description: Rol del usuario (user o admin)
+          enum: [user, admin]
+      example:
+        _id: 60acc54545c8e82e0475f73a
+        first_name: Juan
+        last_name: Gomez
+        email: jgomez@test.com
